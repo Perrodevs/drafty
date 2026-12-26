@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drafty: Claude writes, you publish</title>
+<meta name="description" content="A free Chrome extension. Ask Claude for a post and it shows up next to X, ready for you to review and publish.">
+<meta name="theme-color" content="#2b3fce">
+<link rel="canonical" href="https://perrodevs.github.io/drafty/en/">
+<link rel="alternate" hreflang="es" href="https://perrodevs.github.io/drafty/">
+<link rel="alternate" hreflang="en" href="https://perrodevs.github.io/drafty/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Drafty: Claude writes, you publish">
+<meta property="og:description" content="A free Chrome extension. Ask Claude for a post and it shows up next to X, ready for you to review and publish.">
+<meta property="og:url" content="https://perrodevs.github.io/drafty/en/">
+<meta property="og:image" content="https://perrodevs.github.io/drafty/cover-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="hero"><div class="in">
+  <nav><a class="brand" href="https://perrodevs.github.io/drafty/en/">Drafty</a><a href="#install">Install</a><a href="https://github.com/Perrodevs/drafty">GitHub</a><a href="../" lang="es" hreflang="es">Español</a></nav>
+  <div class="cols">
+    <div>
+      <h1>Claude writes.<br>You publish.</h1>
+      <p class="lead">Ask Claude for a post and it shows up in a Chrome panel, right next to X. Edit it, open it with the text filled in, and press Post yourself.</p>
+      <div class="cta"><a class="btn" href="#install">Install for free</a><a href="https://github.com/Perrodevs/drafty">See the code</a></div>
+    </div>
+    <div>
+      <div class="ask"><p>See how it works. Tap an example:</p>
+<button type="button" aria-pressed="true" data-note="My first Drafty post" data-text="I&#x27;m trying Drafty: Claude writes the post, and I&#x27;m the one who presses Post.
+
+https://perrodevs.github.io/drafty/en/">Tell them I&#x27;m trying Drafty</button>
+<button type="button" aria-pressed="false" data-note="Daily progress" data-text="Finished the first version of my project today.
+
+It works, it looks good, and you can try it. Tomorrow I fix whatever you break.">Write a post about what I built today</button>
+<button type="button" aria-pressed="false" data-note="Conversation starter" data-text="Question for people building in public:
+
+what do you post on the days you got nothing done?">A short one to ask for opinions</button>
+</div>
+      <div class="pile">
+        <article id="sheet" class="sheet p0" aria-live="polite">
+          <p class="note">My first Drafty post</p>
+          <p class="text">I&#x27;m trying Drafty: Claude writes the post, and I&#x27;m the one who presses Post.
+
+https://perrodevs.github.io/drafty/en/</p>
+          <a class="go" target="_blank" rel="noopener" href="https://x.com/intent/tweet?text=I%27m%20trying%20Drafty%3A%20Claude%20writes%20the%20post%2C%20and%20I%27m%20the%20one%20who%20presses%20Post.%0A%0Ahttps%3A%2F%2Fperrodevs.github.io%2Fdrafty%2Fen%2F">Open in X</a>
+        </article>
+        <div class="under p1"></div><div class="under p2"></div>
+      </div>
+    </div>
+  </div>
+</div></header>
+<main>
+<section id="install" class="p1"><div class="in">
+  <h2>Let your agent help you install it</h2>
+  <p class="sub">Paste this to Claude, Codex or whichever agent you use. It does what it can and guides you through the clicks that are yours.</p>
+  <div class="prompt"><p id="prompt">Download https://github.com/Perrodevs/drafty into a permanent folder, read AGENTS.md and help me install Drafty in Chrome and connect it to you. Before installing, tell me which permissions it asks for.</p><button class="btn" type="button" data-copy="prompt" data-done="Copied">Copy</button></div>
+  <h2 class="hand">Or install it by hand</h2>
+  <ol class="steps">
+<li><div><h3>Download Drafty</h3><p><a href="https://github.com/Perrodevs/drafty/archive/refs/heads/main.zip">Get the ZIP</a> and unzip it into a folder you will not move or delete. Chrome runs the extension from there.</p></div></li>
+<li><div><h3>Load it in Chrome</h3><p>Open <code>chrome://extensions</code> and turn on <strong>Developer mode</strong>. Choose <strong>Load unpacked</strong> and select the folder that contains <code>manifest.json</code>. Then click the Drafty icon to open the panel.</p></div></li>
+<li><div><h3>Connect Claude</h3><p>In that folder, double-click <code>drafty.mcpb</code>. The Claude app asks you to confirm and choose the Drafty folder. When the panel says <strong>Claude connected</strong>, you are done.</p></div></li>
+</ol>
+  <p>Using Claude Code or Codex? Replace the path with your folder. You need Node 18 or later.</p>
+  <pre><code>claude mcp add --scope user drafty -- node "/path/to/drafty/mcp/server.js"
+codex mcp add drafty -- node "/path/to/drafty/mcp/server.js"</code></pre>
+</div></section>
+<section class="p0"><div class="in two">
+  <h2>How to use it</h2>
+  <ol class="steps">
+<li><div><h3>Ask in a chat</h3><p>“Write me a post in Drafty about what I built today.” The draft shows up in the panel within seconds.</p></div></li>
+<li><div><h3>Edit it in the panel</h3><p>Change anything you like. The counter tells you how many characters are left.</p></div></li>
+<li><div><h3>Open it in X</h3><p>If you enter your username in the panel, your profile stays in the background and the post opens on top, in its own window.</p></div></li>
+<li><div><h3>Add the image or video</h3><p>This part is yours: copy the image and paste it, or drag in the video. With video, wait until X says <strong>Ready</strong>.</p></div></li>
+<li><div><h3>Publish</h3><p>The last click is always yours. Then choose <strong>I published it</strong> to take it off the pile.</p></div></li>
+</ol>
+</div></section>
+<section class="p2"><div class="in two">
+  <h2>Before you ask</h2>
+  <dl>
+<dt>What does it cost?</dt><dd>Drafty is free and open source. It does not use the X API, so there are no keys and no charge per post.</dd>
+<dt>Can this get my X account suspended?</dt><dd>X forbids driving its website with software. Drafty does not do that: it opens the official X link for writing a post, and you decide whether to publish.</dd>
+<dt>What can the extension see?</dt><dd>It asks for three permissions: side panel, local storage and downloads. It cannot read the pages you visit, X or your account.</dd>
+<dt>Where are my drafts kept?</dt><dd>In the Drafty folder on your computer. The connector does not go online. What you write in the chat does go through the agent you use.</dd>
+<dt>It won't turn green</dt><dd>Keep the Claude app open and check, in the connector's settings, that the chosen folder is the Drafty one. If you just installed it, quit the app completely and open it again.</dd>
+<dt>Does it work on Windows and Linux?</dt><dd>It has been tested on Mac. It is built to work on the other two as well, but nobody has confirmed it yet. If you try it, <a href="https://github.com/Perrodevs/drafty/issues">tell us on GitHub</a>. You need Chrome 123 or later.</dd>
+</dl>
+</div></section>
+</main>
+<footer><div class="in"><strong>Drafty</strong><a href="https://github.com/Perrodevs">Made by poshoDEV</a><a href="https://github.com/Perrodevs/drafty/blob/main/LICENSE">MIT License</a><a href="https://github.com/Perrodevs/drafty/issues">Issues</a><p>An independent project, not affiliated with Anthropic or X.</p></div></footer>
+<script src="../site.js"></script>
+</body>
+</html>
