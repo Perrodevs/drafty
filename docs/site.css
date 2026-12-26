@@ -1,0 +1,79 @@
+/* Papel autocopiante: cada sección es una hoja de la pila. */
+@font-face { font-family: Familjen; src: url(familjen-grotesk.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root { --carbon: #2b3fce; --deep: #1e2da0; --ink: #141c57; --faded: #4c5488; --white: #fff; --canary: #ffe27d; --pink: #ffc4d3; --gut: clamp(20px, 5vw, 72px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--carbon); color: var(--ink); font: 18px/1.5 Familjen, system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ol, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3 { text-wrap: balance; }
+a { color: inherit; text-underline-offset: 3px; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--carbon); outline-offset: 3px; }
+.hero :focus-visible, footer :focus-visible { outline-color: var(--canary); }
+.in { max-width: 1160px; margin: 0 auto; padding: 0 var(--gut); }
+
+.hero { color: #fff; padding-bottom: clamp(56px, 8vw, 104px); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 22px 0; font-weight: 600; font-size: 16px; }
+nav .brand { margin-right: auto; font-size: 26px; font-weight: 700; letter-spacing: -.045em; text-decoration: none; }
+.cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 380px); gap: clamp(36px, 6vw, 88px); align-items: center; padding-top: clamp(20px, 4vw, 56px); }
+h1 { font-size: clamp(44px, 7.4vw, 96px); line-height: .92; font-weight: 700; letter-spacing: -.055em; }
+.lead { margin-top: 26px; max-width: 34em; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.42; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; background: var(--canary); color: var(--ink); font-weight: 700; font-size: 18px; text-decoration: none; }
+.btn:hover { background: #fff; }
+.cta a:not(.btn) { font-weight: 600; }
+
+/* Demo */
+.ask { margin-bottom: 18px; }
+.ask p { margin-bottom: 10px; font-weight: 600; }
+.ask button { display: block; width: 100%; padding: 12px 14px; border: 1.5px solid rgb(255 255 255 / .55); background: var(--deep); color: #fff; text-align: left; font-weight: 500; line-height: 1.35; }
+.ask button + button { margin-top: 8px; }
+.ask button:hover, .ask button[aria-pressed=true] { background: #fff; color: var(--ink); border-color: #fff; }
+.pile { color: var(--ink); }
+.sheet { position: relative; padding: 18px 18px 18px; background: var(--paper); clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%); }
+.sheet::before { content: ""; position: absolute; top: 0; right: 0; width: 28px; height: 28px; background: linear-gradient(45deg, rgb(20 28 87 / .28) 50%, transparent 50%); }
+.sheet .note { margin-right: 32px; font-size: 14px; color: var(--faded); }
+.sheet .text { min-height: 8.4em; margin-top: 8px; font-size: 20px; line-height: 1.38; font-weight: 500; white-space: pre-wrap; }
+.sheet .go { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 16px; background: var(--carbon); color: #fff; font-weight: 600; text-decoration: none; }
+.sheet .go:hover { background: var(--deep); }
+.under { height: 10px; margin: 0 8px; background: var(--paper); border-top: 1px solid rgb(20 28 87 / .3); }
+.under + .under { margin: 0 16px; }
+.p0 { --paper: var(--white); } .p1 { --paper: var(--canary); } .p2 { --paper: var(--pink); }
+
+/* Hojas */
+section { padding: clamp(56px, 8vw, 104px) 0; background: var(--paper); }
+h2 { max-width: 15em; font-size: clamp(36px, 5vw, 62px); line-height: 1; font-weight: 700; letter-spacing: -.045em; }
+.sub { margin-top: 18px; max-width: 38em; font-size: 20px; }
+.prompt { display: grid; grid-template-columns: 1fr auto; gap: 16px 24px; align-items: center; margin-top: 32px; padding: 22px 24px; background: var(--ink); color: #fff; }
+.prompt p { font-size: 20px; line-height: 1.4; font-weight: 500; overflow-wrap: anywhere; }
+.prompt :focus-visible { outline-color: var(--canary); }
+.steps { list-style: none; counter-reset: s; margin-top: 44px; }
+.steps > li { counter-increment: s; display: grid; grid-template-columns: 72px minmax(0, 1fr); padding: 26px 0; border-top: 2px solid var(--ink); }
+.steps > li::before { content: counter(s); font-size: 52px; line-height: .9; font-weight: 700; letter-spacing: -.05em; }
+h3 { font-size: 25px; line-height: 1.15; font-weight: 700; letter-spacing: -.025em; }
+.steps p, dd { max-width: 40em; margin-top: 8px; }
+.hand { margin-top: 56px; }
+code { padding: .08em .32em; background: rgb(20 28 87 / .1); font: .88em/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+pre { margin: 10px 0 0; padding: 14px 16px; background: rgb(20 28 87 / .1); white-space: pre-wrap; overflow-wrap: anywhere; font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+pre code { padding: 0; background: none; font: inherit; }
+.two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 88px); }
+.two .steps { margin-top: 0; }
+dl { margin-top: 0; }
+dt { padding-top: 22px; border-top: 2px solid var(--ink); font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -.02em; }
+dd { padding-bottom: 24px; }
+footer { padding: 56px 0 64px; color: #fff; }
+footer .in { display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: baseline; }
+footer p { flex-basis: 100%; font-size: 15px; }
+footer strong { margin-right: auto; font-size: 34px; letter-spacing: -.045em; }
+
+@media (max-width: 860px) {
+  .cols, .two { grid-template-columns: minmax(0, 1fr); }
+  .prompt { grid-template-columns: 1fr; }
+  .steps > li { grid-template-columns: 48px minmax(0, 1fr); }
+  .steps > li::before { font-size: 38px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .arrive { animation: arrive .36s cubic-bezier(.2, .8, .3, 1); }
+  @keyframes arrive { from { transform: translateY(-36px) rotate(-2deg); opacity: 0; } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
