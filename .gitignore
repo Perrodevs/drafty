@@ -1,0 +1,5 @@
+drafts/queue.json
+drafts/media/*
+drafts/connection.json
+drafts/*.tmp
+.DS_Store
