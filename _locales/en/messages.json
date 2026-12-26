@@ -1,0 +1,156 @@
+{
+  "desc": {
+    "message": "Claude writes the post. You review it and publish it on X."
+  },
+  "connected": {
+    "message": "$A$ connected",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "connect": {
+    "message": "Connect Claude"
+  },
+  "connectTitle": {
+    "message": "Connect Claude"
+  },
+  "connectHow": {
+    "message": "In the Drafty folder, double-click drafty.mcpb. Claude asks you to confirm the install and choose the Drafty folder."
+  },
+  "connectThen": {
+    "message": "Keep the Claude app open. This notice changes on its own once it connects. If it doesn't change, check in the connector's settings that the chosen folder is the Drafty one."
+  },
+  "close": {
+    "message": "Close"
+  },
+  "position": {
+    "message": "$A$ of $B$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "prev": {
+    "message": "Previous draft"
+  },
+  "next": {
+    "message": "Next draft"
+  },
+  "done": {
+    "message": "Published"
+  },
+  "open": {
+    "message": "Open in X"
+  },
+  "discard": {
+    "message": "Discard"
+  },
+  "discarded": {
+    "message": "Draft discarded."
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "published": {
+    "message": "I published it"
+  },
+  "moved": {
+    "message": "Moved to Published."
+  },
+  "restore": {
+    "message": "Move back to drafts"
+  },
+  "copyImage": {
+    "message": "Copy image"
+  },
+  "imageCopied": {
+    "message": "Image copied. Paste it in X with ⌘V or Ctrl+V."
+  },
+  "saveVideo": {
+    "message": "Save video"
+  },
+  "videoSaved": {
+    "message": "Video saved. Drag it from its folder into the X window."
+  },
+  "opened": {
+    "message": "Ready in X. Check it, then publish."
+  },
+  "left": {
+    "message": "$A$ left",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "over": {
+    "message": "$A$ over",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyTitle": {
+    "message": "What do you want to share today?"
+  },
+  "emptyBody": {
+    "message": "Ask Claude and the draft shows up here. For example:"
+  },
+  "emptyPrompt": {
+    "message": "Write me a post in Drafty about what I built today."
+  },
+  "copyPrompt": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "Copied. Paste it to Claude."
+  },
+  "badFile": {
+    "message": "Couldn't read drafts/queue.json: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "notArray": {
+    "message": "it must be a list of drafts"
+  },
+  "skipped": {
+    "message": "Skipped $A$ malformed drafts in drafts/queue.json: check that each has text, a unique id and a valid file.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "mediaMissing": {
+    "message": "Couldn't find $A$ in drafts/media.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "mediaFail": {
+    "message": "That didn't work: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "textLabel": {
+    "message": "Post text"
+  },
+  "handle": {
+    "message": "Your X username, to open your profile behind the post"
+  }
+}
