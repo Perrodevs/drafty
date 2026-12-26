@@ -1,0 +1,156 @@
+{
+  "desc": {
+    "message": "Claude escribe el post. Tú lo revisas y lo publicas en X."
+  },
+  "connected": {
+    "message": "$A$ conectado",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "connect": {
+    "message": "Conectar Claude"
+  },
+  "connectTitle": {
+    "message": "Conecta Claude"
+  },
+  "connectHow": {
+    "message": "En la carpeta de Drafty, abre drafty.mcpb con doble clic. Claude te pide confirmar la instalación y elegir la carpeta de Drafty."
+  },
+  "connectThen": {
+    "message": "Mantén abierta la app de Claude. Este aviso cambia solo cuando se conecte. Si no cambia, revisa en los ajustes del conector que la carpeta elegida sea la de Drafty."
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "position": {
+    "message": "$A$ de $B$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "prev": {
+    "message": "Borrador anterior"
+  },
+  "next": {
+    "message": "Borrador siguiente"
+  },
+  "done": {
+    "message": "Publicados"
+  },
+  "open": {
+    "message": "Abrir en X"
+  },
+  "discard": {
+    "message": "Descartar"
+  },
+  "discarded": {
+    "message": "Borrador descartado."
+  },
+  "undo": {
+    "message": "Deshacer"
+  },
+  "published": {
+    "message": "Ya lo publiqué"
+  },
+  "moved": {
+    "message": "Guardado en Publicados."
+  },
+  "restore": {
+    "message": "Regresar a borradores"
+  },
+  "copyImage": {
+    "message": "Copiar imagen"
+  },
+  "imageCopied": {
+    "message": "Imagen copiada. Pégala en X con ⌘V o Ctrl+V."
+  },
+  "saveVideo": {
+    "message": "Guardar video"
+  },
+  "videoSaved": {
+    "message": "Video guardado. Arrástralo desde su carpeta a la ventana de X."
+  },
+  "opened": {
+    "message": "Listo en X. Revísalo y publícalo."
+  },
+  "left": {
+    "message": "Quedan $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "over": {
+    "message": "Sobran $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyTitle": {
+    "message": "¿Qué quieres contar hoy?"
+  },
+  "emptyBody": {
+    "message": "Pídeselo a Claude y el borrador aparece aquí. Por ejemplo:"
+  },
+  "emptyPrompt": {
+    "message": "Hazme un post en Drafty sobre lo que construí hoy."
+  },
+  "copyPrompt": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "Copiado. Pégaselo a Claude."
+  },
+  "badFile": {
+    "message": "No pude leer drafts/queue.json: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "notArray": {
+    "message": "debe ser una lista de borradores"
+  },
+  "skipped": {
+    "message": "Salté $A$ borradores mal escritos en drafts/queue.json: revisa que tengan texto, un id único y un archivo válido.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "mediaMissing": {
+    "message": "No encontré $A$ en drafts/media.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "mediaFail": {
+    "message": "No se pudo: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "textLabel": {
+    "message": "Texto del post"
+  },
+  "handle": {
+    "message": "Tu usuario de X, para abrir tu perfil de fondo"
+  }
+}
