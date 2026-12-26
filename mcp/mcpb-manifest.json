@@ -1,0 +1,60 @@
+{
+  "manifest_version": "0.3",
+  "name": "drafty",
+  "display_name": "Drafty",
+  "version": "0.2.2",
+  "description": "Leave X posts ready in the Drafty panel in Chrome. You review and publish them.",
+  "author": {
+    "name": "poshoDEV",
+    "url": "https://github.com/Perrodevs"
+  },
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/server.js",
+        "${user_config.folder}"
+      ],
+      "env": {}
+    }
+  },
+  "user_config": {
+    "folder": {
+      "type": "directory",
+      "title": "Drafty folder",
+      "description": "The folder Chrome loads the extension from. It contains manifest.json.",
+      "required": true
+    }
+  },
+  "tools": [
+    {
+      "name": "create_draft",
+      "description": "Leave a post ready in the Drafty panel"
+    },
+    {
+      "name": "list_drafts",
+      "description": "List the drafts in Drafty"
+    },
+    {
+      "name": "update_draft",
+      "description": "Change a draft"
+    },
+    {
+      "name": "delete_draft",
+      "description": "Remove a draft"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
